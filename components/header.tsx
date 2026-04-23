@@ -61,7 +61,7 @@ export function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
+                className="text-sm font-medium text-white/80 hover:text-primary transition-colors relative group"
               >
                 {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
@@ -88,7 +88,7 @@ export function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 text-foreground"
+            className="md:hidden p-2 text-white"
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -110,7 +110,7 @@ export function Header() {
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="block text-foreground/80 hover:text-primary py-2"
+                  className="block text-white/80 hover:text-primary py-2"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.label}
